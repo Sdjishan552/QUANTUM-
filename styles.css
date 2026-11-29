@@ -326,3 +326,11 @@ body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:v
 .formula-card-head h3{font:700 15px Manrope;margin:0 0 4px;color:#263650}
 #formulaChapter{width:100%}
 @media print{.formula-chapter-heading{margin-bottom:2mm;padding-bottom:1.5mm}.formula-chapter-heading h2{font-size:13pt}.formula-chapter-list{gap:5mm}.formula-print-group{break-before:auto}.formula-print-group>h2{break-after:avoid}}
+
+
+/* Formula appendix option in the question-book PDF builder. */
+.formula-appendix{break-before:page;page-break-before:always;margin-top:8mm}
+.formula-appendix>h1{font-size:17pt!important;text-align:left!important;margin:0 0 2mm!important;padding:0 0 2mm!important;border-bottom:1px solid #333}
+.formula-appendix .formula-print-group{margin:0 0 5mm}
+.formula-appendix .formula-print-entry{break-inside:avoid}
+@media print{.formula-appendix{break-before:page;page-break-before:always;margin-top:0}.formula-appendix>h1{font-size:15pt!important}}
