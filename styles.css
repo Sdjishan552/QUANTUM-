@@ -213,3 +213,60 @@ html,body{max-width:100%;overflow-x:hidden}.app-shell,.main-area,.content,.dashb
 .answer-table tbody tr{break-inside:avoid;page-break-inside:avoid}
 @media(max-width:800px){.answer-reveal summary{font-size:14px;padding:12px 13px}.answer-content{font-size:15px}}
 @media print{.answer-key{break-before:page;page-break-before:always;margin-top:0}.answer-key h2{break-after:avoid}.answer-table{font-size:9pt}.answer-table th,.answer-table td{padding:2mm}}
+
+
+/* Brighter red, white, blue and varied accent palette. */
+:root{--ink:#202d45;--muted:#748198;--line:#e6ebf3;--purple:#6258cf;--purple2:#8c6be8;--teal:#0d9f9a;--coral:#e64d61;--yellow:#f1aa32;--bg:#f6f8fc;--card:#fff;--shadow:0 12px 32px #1c35520d}
+body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:var(--ink)}
+.btn-primary{background:linear-gradient(120deg,#2469d8,#6958d3 68%,#dc5268);box-shadow:0 7px 16px #315fc12b}
+.btn-light{background:#eef4ff;color:#285dbb}
+.btn-outline:hover{border-color:#8fb2ed;color:#245fbe;background:#f8fbff}
+.btn-danger{background:#fff0f1;color:#c9384d;border:1px solid #ffd4d9}
+.eyebrow{color:#275fbb}
+.nav-item.active{color:#245fbe;background:#edf4ff;box-shadow:inset 3px 0 #2f6ed1}
+.nav-item:hover{background:#f0f5ff;color:#245fbe}
+.mobile-nav-item.active{color:#245fbe;background:#edf4ff}
+.mobile-nav-item.mobile-add span{background:linear-gradient(135deg,#2368d5,#6c58d4 70%,#dc5268)}
+.brand-mark{background:linear-gradient(145deg,#2469d8,#6558d0 68%,#dc5268)}
+.welcome{background:linear-gradient(112deg,#1f67d2 0%,#5659cf 48%,#d94f68 100%);box-shadow:0 14px 30px #3c60c12b}
+.stat-card:nth-child(1){border-top:3px solid #2872dc}.stat-card:nth-child(2){border-top:3px solid #e65465}.stat-card:nth-child(3){border-top:3px solid #17a58b}.stat-card:nth-child(4){border-top:3px solid #f1a52c}
+.stat-icon.purple{background:#eaf2ff;color:#2167cc}.stat-icon.mint{background:#e5f7f0;color:#128c78}.stat-icon.peach{background:#fff0e9;color:#df6546}.stat-icon.yellow{background:#fff6df;color:#bd8012}
+.bar-fill{background:linear-gradient(90deg,#246bd5 0%,#6558d0 55%,#df5366 100%)}
+.q-index{background:#eaf2ff;color:#2864be}
+.quick-tile{background:#f0f5ff;color:#285dbb;border-color:#dfeaff}.quick-tile:hover{background:#fff0f1;color:#bd3e51}
+.input:focus,.select:focus,.textarea:focus{border-color:#5d8fe0;box-shadow:0 0 0 3px #3973d51c}
+.question-card{border-left:3px solid #d9e7fb}.question-card:nth-child(4n+2){border-left-color:#f3ccd1}.question-card:nth-child(4n+3){border-left-color:#ccece4}.question-card:nth-child(4n){border-left-color:#f5e1bd}
+.question-card:hover{border-color:#a9c7f0}
+.qid{color:#235fb8;background:#eaf2ff}
+.question-card:nth-child(4n+2) .qid{color:#b33e50;background:#fff0f1}.question-card:nth-child(4n+3) .qid{color:#137f6d;background:#e8f8f2}.question-card:nth-child(4n) .qid{color:#98630c;background:#fff6e2}
+.chapter-card:nth-child(4n+1) .chapter-dot{background:#eaf2ff;color:#2868c5}.chapter-card:nth-child(4n+2) .chapter-dot{background:#fff0f1;color:#c44255}.chapter-card:nth-child(4n+3) .chapter-dot{background:#e5f7f0;color:#138674}.chapter-card:nth-child(4n) .chapter-dot{background:#fff5df;color:#b47b14}
+.pill{background:#edf4ff;color:#285fba}
+.checkline input,.builder-row input{accent-color:#286bd2}
+.upload-zone{border-color:#bdd0f1;background:#f7faff}.upload-zone:hover{border-color:#e58791;background:#fff9f9}.upload-zone .upload-icon{color:#2c6ac8}
+.ocr-note{background:#fff6e6;color:#81570d;border-color:#f5deb0}
+.toast{background:#23334d}.toast.error:before{color:#ff7d88}
+.offline-badge{background:#eef9f4;border-color:#d8f0e5}
+
+/* A quiet, compact answer reveal under each practice question. */
+.answer-reveal{margin:5px 0 0;border:0;border-radius:0;background:transparent;overflow:visible}
+.answer-reveal summary{display:inline-flex;align-items:center;gap:5px;padding:2px 0;color:#8792a4;font-size:10px;font-weight:500;cursor:pointer;list-style:none;transition:color .15s}
+.answer-reveal summary::-webkit-details-marker{display:none}
+.answer-reveal summary::after{content:"⌄";font-size:12px;color:#a1aaba}
+.answer-reveal[open] summary::after{content:"⌃"}
+.answer-reveal summary:hover{color:#3267b5}
+.answer-content{margin:4px 0 3px;padding:2px 0 2px 9px;border-left:2px solid #d8e5f7;color:#59677c;font-size:11px;line-height:1.5}
+@media(max-width:800px){.answer-reveal summary{font-size:11px;padding:3px 0}.answer-content{font-size:13px}}
+
+/* Space-efficient PDF numbering and answer key. */
+.print-book .serial-print{display:inline-block;min-width:1.7em;color:#222;font-weight:700}
+.print-book .qid-print{font-weight:600;margin-right:2mm}
+.answer-key{break-before:auto;page-break-before:auto;margin:7mm 0 0}
+.answer-key h2{font-size:12pt;margin:0 0 2mm;padding:0 0 1mm;border-bottom:1px solid #888}
+.answer-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8.5pt;line-height:1.25}
+.answer-table th,.answer-table td{border:1px solid #aaa;padding:1mm 1.5mm;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.answer-table thead{display:table-header-group;background:#f1f4f8}
+.answer-table tbody tr{break-inside:avoid;page-break-inside:avoid}
+.answer-table th:first-child,.answer-table td:first-child{width:8%;white-space:nowrap;text-align:center}
+.answer-table th:nth-child(2),.answer-table td:nth-child(2){width:24%;white-space:nowrap}
+.answer-table td:last-child{width:68%}
+@media print{.answer-key{break-before:auto;page-break-before:auto;margin-top:5mm}.answer-key h2{font-size:11pt}.answer-table{font-size:8pt;line-height:1.2}.answer-table th,.answer-table td{padding:.8mm 1.2mm}}
