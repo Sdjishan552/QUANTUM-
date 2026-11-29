@@ -279,3 +279,50 @@ body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:v
 .answer-table th:nth-child(3n+2),.answer-table td:nth-child(3n+2){width:10%;white-space:nowrap;font-size:6.8pt}
 .answer-table th:nth-child(3n),.answer-table td:nth-child(3n){width:19.833%;overflow-wrap:anywhere}
 @media print{.answer-table{font-size:7pt}.answer-table th,.answer-table td{padding:.6mm .8mm}.answer-table th:nth-child(3n+2),.answer-table td:nth-child(3n+2){font-size:6.5pt}}
+
+
+/* Formula Book: visual math entry, preview cards, and separate print layout. */
+.formula-head-actions{display:flex;gap:8px;flex-wrap:wrap}
+.formula-tip{margin:0 0 16px;padding:13px 15px;border-radius:13px;background:linear-gradient(105deg,#eef5ff,#fff1f2 65%,#effaf5);border:1px solid #e3ebfa;color:#52627a;font-size:12px;line-height:1.55}
+.formula-tip b{color:#285fb8}
+.formula-list{display:grid;gap:12px}
+.formula-card{background:#fff;border:1px solid #e7ebf3;border-left:4px solid #3474d1;border-radius:14px;padding:15px 17px;box-shadow:var(--shadow)}
+.formula-card:nth-child(4n+2){border-left-color:#dc5368}.formula-card:nth-child(4n+3){border-left-color:#159884}.formula-card:nth-child(4n){border-left-color:#eaa638}
+.formula-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.formula-card-head h2{font:700 15px Manrope;margin:0 0 4px;color:#263650}
+.formula-topic{display:inline-block;border-radius:20px;padding:3px 8px;background:#edf4ff;color:#3267b6;font-size:10px;font-weight:700}
+.formula-actions{display:flex;gap:5px;flex:none}
+.formula-math{margin:10px 0;padding:10px 12px;border-radius:10px;background:#f7f9fd;color:#203755;overflow-x:auto}
+.formula-notes{margin:8px 0 0;color:#6d788c;font-size:12px;line-height:1.55;white-space:normal}
+.formula-editor-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:15px;align-items:start}
+.formula-editor{display:grid;gap:15px}
+.formula-editor .field{min-width:0}
+.formula-editor .field-row{align-items:start}
+.formula-expression{min-height:104px;font:15px/1.6 Consolas,'Courier New',monospace;white-space:pre-wrap}
+.formula-notes-input{min-height:80px}
+.math-toolbar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+.math-tool{border:1px solid #dce5f2;border-radius:8px;background:#fff;color:#385a89;padding:7px 9px;font:600 11px 'DM Sans';cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.math-tool:hover{background:#eef5ff;border-color:#8fb2e7;transform:translateY(-1px)}
+.formula-preview-wrap{padding:13px 15px;border:1px solid #dce8f8;border-radius:12px;background:linear-gradient(110deg,#f2f7ff,#fff8f7)}
+.formula-preview-label{font-size:10px;text-transform:uppercase;letter-spacing:1px;font-weight:800;color:#74839a;margin-bottom:7px}
+.formula-preview{min-height:44px;display:flex;align-items:center;justify-content:center;overflow-x:auto;color:#263d60;text-align:center}
+.formula-preview .katex-display{margin:.4em 0}
+.formula-form-actions{display:flex;gap:8px;flex-wrap:wrap}
+.formula-side-note{padding:15px;border:1px solid #f1dfc0;border-radius:13px;background:#fff9eb;color:#785a28;font-size:12px;line-height:1.6}
+.formula-side-note b{color:#986b1c}.formula-side-note p{margin:8px 0 0}.formula-side-note code{background:#fff;padding:2px 5px;border-radius:4px;color:#285fb8}
+.formula-print{margin-top:10px}.formula-print h1{font-size:19pt!important;margin:0 0 2mm!important;padding-bottom:2mm!important;border-bottom:1px solid #333}.formula-book-meta{font-size:9pt;color:#555;margin:0 0 6mm}
+.formula-print-group{margin:0 0 5mm}.formula-print-group>h2{font-size:13pt!important;margin:4mm 0 2mm!important;padding:0 0 1mm!important;border-bottom:1px solid #aaa;break-after:avoid}
+.formula-print-entry{break-inside:avoid;margin:0 0 4mm;padding:0 0 3mm;border-bottom:1px solid #ddd}.formula-print-entry h3{font-size:10.5pt;margin:0 0 1mm}.formula-print-math{font-size:12pt;overflow-x:auto}.formula-print-math .katex-display{margin:.45em 0;text-align:left}.formula-print-entry p{font-size:9pt;line-height:1.4;color:#444;margin:1mm 0 0}
+@media(max-width:800px){.formula-editor-layout{grid-template-columns:1fr}.formula-side-note{order:-1}.formula-head-actions{width:100%}.formula-head-actions .btn{flex:1}.formula-card{padding:13px}.formula-math{overflow-x:auto}}
+@media(max-width:500px){.formula-card-head{flex-direction:column}.formula-actions{width:100%}.formula-actions .btn{flex:1}.formula-editor .field-row{grid-template-columns:1fr}}
+@media print{.formula-print{border:0;border-radius:0;box-shadow:none;padding:0;margin:0;background:#fff;color:#111}.formula-print h1{text-align:left!important}.formula-print-group{break-inside:auto}.formula-print-entry{break-inside:avoid}.formula-print-math{overflow:visible}}
+
+
+/* Organize formulas in the same chapter order as the question bank. */
+.formula-chapter-list{display:grid;gap:22px}
+.formula-chapter-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 9px;padding:0 0 8px;border-bottom:1px solid #e3e9f2}
+.formula-chapter-heading h2{margin:0;color:#2c3e59;font:800 17px Manrope}
+.formula-chapter-group .formula-list{gap:9px}
+.formula-card-head h3{font:700 15px Manrope;margin:0 0 4px;color:#263650}
+#formulaChapter{width:100%}
+@media print{.formula-chapter-heading{margin-bottom:2mm;padding-bottom:1.5mm}.formula-chapter-heading h2{font-size:13pt}.formula-chapter-list{gap:5mm}.formula-print-group{break-before:auto}.formula-print-group>h2{break-after:avoid}}
