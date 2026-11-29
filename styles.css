@@ -270,3 +270,12 @@ body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:v
 .answer-table th:nth-child(2),.answer-table td:nth-child(2){width:24%;white-space:nowrap}
 .answer-table td:last-child{width:68%}
 @media print{.answer-key{break-before:auto;page-break-before:auto;margin-top:5mm}.answer-key h2{font-size:11pt}.answer-table{font-size:8pt;line-height:1.2}.answer-table th,.answer-table td{padding:.8mm 1.2mm}}
+
+
+/* Three compact question-answer groups across each answer-key row. */
+.answer-table{table-layout:fixed;width:100%;font-size:7.3pt;line-height:1.18}
+.answer-table th,.answer-table td{padding:.7mm .9mm}
+.answer-table th:nth-child(3n+1),.answer-table td:nth-child(3n+1){width:3.5%;text-align:center;white-space:nowrap}
+.answer-table th:nth-child(3n+2),.answer-table td:nth-child(3n+2){width:10%;white-space:nowrap;font-size:6.8pt}
+.answer-table th:nth-child(3n),.answer-table td:nth-child(3n){width:19.833%;overflow-wrap:anywhere}
+@media print{.answer-table{font-size:7pt}.answer-table th,.answer-table td{padding:.6mm .8mm}.answer-table th:nth-child(3n+2),.answer-table td:nth-child(3n+2){font-size:6.5pt}}
