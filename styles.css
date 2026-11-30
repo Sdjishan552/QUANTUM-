@@ -349,3 +349,6 @@ body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:v
   .formula-print-group>h2{break-after:avoid-page;page-break-after:avoid}
   .formula-print-math .katex-display{margin:.15em 0;text-align:left}
 }
+
+/* Optional solution-book references */
+.solution-reference-editor{border:1px solid #eeedf5;border-radius:11px;padding:11px 12px;background:#fcfbff}.solution-reference-editor>summary{list-style:none;cursor:pointer;color:#6855ed;font-size:10px;font-weight:700}.solution-reference-editor>summary::-webkit-details-marker{display:none}.solution-reference-editor>summary span{display:block;margin:4px 0 0 17px;color:#9998aa;font-size:9px;font-weight:500}.solution-reference-fields{display:grid;gap:11px;margin-top:13px}.solution-reference-fields .field-row{align-items:start}.book-reference{margin-top:9px;border-radius:9px;background:#f8f7ff;border:1px solid #eeebff;padding:8px 10px}.book-reference summary{font-size:10px;font-weight:700;color:#6855ed;cursor:pointer}.book-reference-content{display:flex;flex-wrap:wrap;gap:6px 14px;padding-top:8px;color:#64637a;font-size:10px}.book-reference-content b{color:#8d8ca1;font-weight:600;margin-right:3px}@media(max-width:500px){.solution-reference-fields .field-row{grid-template-columns:1fr}.book-reference-content{display:grid;gap:5px}}
