@@ -402,3 +402,24 @@ body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:v
   .formula-print-group>h2{break-after:avoid-page;page-break-after:avoid;margin:2.5mm 0 1.5mm}
   .formula-print-math .katex-display{margin:.15em 0;text-align:left}
 }
+
+/* Practice quiz and chapter performance */
+.quiz-setup,.quiz-session,.quiz-result{padding:22px}
+.quiz-session-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.quiz-timer{font:700 16px 'DM Sans',sans-serif;color:#b33e50;font-variant-numeric:tabular-nums}
+.quiz-progress,.accuracy-track{height:7px;border-radius:99px;background:#edf0f5;overflow:hidden}
+.quiz-progress>div{height:100%;border-radius:inherit;background:linear-gradient(90deg,#286bd2,#6858d2);transition:width .2s ease}
+.quiz-question{margin:20px 0 10px;color:#263650;font:700 15px Manrope,sans-serif}
+.quiz-question-text{font:600 15px/1.65 'DM Sans',sans-serif;color:#202c40;white-space:normal;overflow-wrap:anywhere;margin:12px 0 18px}
+.quiz-answer{margin:16px 0;padding:14px;border-left:3px solid #2b9b7d;border-radius:8px;background:#f1faf6;color:#263650;line-height:1.6}
+.quiz-answer .math-content{margin-top:6px;overflow-wrap:anywhere}
+.quiz-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-top:20px}
+.quiz-result{text-align:center;margin-bottom:16px}
+.quiz-score{font:800 42px Manrope,sans-serif;color:#286bd2}.quiz-score small{font-size:18px;color:#8390a3}
+.quiz-result h2{margin:3px 0 8px}.quiz-result p{color:#68758a}
+.chapter-accuracy-panel{margin-top:16px}
+.accuracy-list{display:grid;gap:15px}
+.accuracy-row{display:grid;grid-template-columns:minmax(130px,1fr) minmax(80px,1.3fr) auto;gap:12px;align-items:center}
+.accuracy-label{display:grid;gap:3px;min-width:0}.accuracy-label b{color:#2c3e59;overflow-wrap:anywhere}.accuracy-label span{font-size:11px;color:#7d899a}
+.accuracy-fill{height:100%;border-radius:inherit;background:linear-gradient(90deg,#e6a63e,#df5366)}
+@media(max-width:600px){.quiz-setup,.quiz-session,.quiz-result{padding:16px}.accuracy-row{grid-template-columns:1fr auto;gap:7px}.accuracy-track{grid-column:1/-1;grid-row:2}.accuracy-row .btn{grid-column:2;grid-row:1}.quiz-question-text{font-size:14px}}
