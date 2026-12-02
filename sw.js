@@ -1,5 +1,5 @@
 const CACHE='quant-vault-shell-v29';
-const CACHE='quant-vault-shell-v30';
+const CACHE='quant-vault-shell-v31';
 const SHELL=['./','./index.html','./styles.css','./app.js','./firebase-config.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
