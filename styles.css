@@ -433,3 +433,63 @@ body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:v
 
 /* Comfortable paging for large local collections. */
 .load-more-wrap{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:17px 0 4px}.load-more-wrap .subtle{font-size:10px}
+/* Local-only dark theme: restrained surfaces, soft borders, and clear readable text. */
+body.dark-mode{--ink:#edf1f7;--muted:#a4afbf;--line:#303949;--purple:#aa9cff;--purple2:#b69eff;--bg:#11151d;--card:#1a202b;--shadow:0 14px 36px #0005;color-scheme:dark;background:var(--bg);color:var(--ink)}
+.dark-mode .sidebar,.dark-mode .panel,.dark-mode .stat-card,.dark-mode .question-card,.dark-mode .chapter-card,.dark-mode .formula-card,.dark-mode .builder-row,.dark-mode .setting-item,.dark-mode .modal,.dark-mode .formula-preview-wrap,.dark-mode .formula-side-note,.dark-mode .quiz-chapter-pick{background:#1a202b!important;border-color:#303949!important;color:#edf1f7}
+.dark-mode .topbar{background:#151a23ed;border-color:#2c3442;color:#edf1f7}
+.dark-mode .sidebar{border-right-color:#2c3442!important}
+.dark-mode .brand small,.dark-mode .nav-label,.dark-mode .nav-count,.dark-mode .crumb,.dark-mode .crumb-slash,.dark-mode .today-label,.dark-mode .subtle,.dark-mode .stat-label,.dark-mode .stat-foot,.dark-mode .q-meta,.dark-mode .field-help,.dark-mode .chapter-card p,.dark-mode .chapter-card-foot,.dark-mode .setting-item p,.dark-mode .builder-row small,.dark-mode .upload-zone small,.dark-mode .formula-book-meta,.dark-mode .pin-hint{color:#9ca8b9!important}
+.dark-mode .crumb b,.dark-mode .page-head h1,.dark-mode .panel-head h2,.dark-mode .chapter-card h3,.dark-mode .stat-value,.dark-mode .recent-info b,.dark-mode .builder-row b,.dark-mode .setting-item b,.dark-mode .field label,.dark-mode .modal-head h2,.dark-mode .quiz-question,.dark-mode .quiz-question-text{color:#edf1f7}
+.dark-mode .nav-item{color:#a8b2c2}
+.dark-mode .nav-item:hover,.dark-mode .quick-tile:hover{background:#252238;color:#c2b8ff}
+.dark-mode .nav-item.active{background:#29243e;color:#c2b8ff;box-shadow:inset 3px 0 #a999ff}
+.dark-mode .offline-badge{background:#172720;border-color:#28483b}
+.dark-mode .offline-badge b{color:#d6f3e3}
+.dark-mode .nav-count,.dark-mode .q-meta{color:#98a4b5}
+.dark-mode .page-head p,.dark-mode .empty-state,.dark-mode .empty-state p{color:#aab4c3}
+.dark-mode .btn-outline{background:#202734;color:#d2d9e4;border-color:#3a4556}
+.dark-mode .btn-outline:hover{background:#293344;border-color:#65738a}
+.dark-mode .btn-light,.dark-mode .quick-tile{background:#29243e;color:#c2b8ff;border-color:#3b355a}
+.dark-mode .btn-danger{background:#3a2228;color:#ffadb4;border-color:#573039}
+.dark-mode .input,.dark-mode .select,.dark-mode .textarea,.dark-mode input:not([type=checkbox]):not([type=radio]):not([type=color]):not([type=file]),.dark-mode select,.dark-mode textarea{background:#121720;color:#edf1f7;border-color:#394455}
+.dark-mode .input::placeholder,.dark-mode .textarea::placeholder{color:#778397}
+.dark-mode .input:focus,.dark-mode .select:focus,.dark-mode .textarea:focus{border-color:#a999ff;box-shadow:0 0 0 3px #a999ff27}
+.dark-mode select option{background:#1a202b;color:#edf1f7}
+.dark-mode .question-text,.dark-mode .math-content,.dark-mode .chapter-bars .bar-label span:first-child,.dark-mode .formula-math,.dark-mode .formula-rich-note,.dark-mode .formula-plain-text,.dark-mode .formula-preview{color:#dbe2ed}
+.dark-mode .q-card-bottom,.dark-mode .chapter-card-foot,.dark-mode .recent-row{border-color:#2c3543}
+.dark-mode .tag,.dark-mode .pill,.dark-mode .qid,.dark-mode .q-index,.dark-mode .chapter-dot,.dark-mode .stat-icon.purple{background:#29243e;color:#c2b8ff}
+.dark-mode .stat-icon.mint{background:#19352f;color:#79d5b1}.dark-mode .stat-icon.peach{background:#3a2924;color:#ffae8e}.dark-mode .stat-icon.yellow{background:#3a3220;color:#f2cb70}
+.dark-mode .bar-track,.dark-mode .quiz-progress,.dark-mode .accuracy-track{background:#2b3442}
+.dark-mode .upload-zone{background:#191d2a;border-color:#51456e}.dark-mode .upload-zone:hover{background:#211f33}
+.dark-mode .image-preview{background:#121720}
+.dark-mode .ocr-note{background:#332d1c;color:#f0d993;border-color:#594b29}
+.dark-mode .notice{background:#202633;color:#bac4d2}
+.dark-mode .formula-tip{background:linear-gradient(110deg,#22253a,#30242b 62%,#1c302c);border-color:#363b50;color:#c4ccda}
+.dark-mode .formula-tip b,.dark-mode .formula-side-note b{color:#d2c8ff}
+.dark-mode .formula-topic{background:#29243e;color:#c2b8ff}
+.dark-mode .formula-side-note{background:#242332!important;border-color:#3a374d!important;color:#c4c6d4}
+.dark-mode .formula-preview-wrap{background:linear-gradient(110deg,#1d2634,#282330)!important;border-color:#343f50!important}
+.dark-mode .formula-preview-label{color:#9eabc0}
+.dark-mode .rich-note-editor{background:#121720;color:#e5e9f1;border-color:#394455}
+.dark-mode .rich-note-editor h2,.dark-mode .rich-note-editor h3,.dark-mode .formula-rich-note h2,.dark-mode .formula-rich-note h3{color:#e6e1ff}
+.dark-mode .rich-note-editor blockquote,.dark-mode .formula-rich-note blockquote{background:#252337;color:#c7c2dc;border-color:#9b8be8}
+.dark-mode .math-tool,.dark-mode .note-color-tool,.dark-mode .note-highlight-tool{background:#202734;color:#d2d9e4;border-color:#3a4556}
+.dark-mode .book-reference{background:#242238;border-color:#3c3656}.dark-mode .book-reference-content{color:#c4c7d4}.dark-mode .book-reference-content b{color:#9da5b8}
+.dark-mode .solution-reference-editor{background:#1c1c29;border-color:#39364b}.dark-mode .solution-reference-editor>summary{color:#b9adff}.dark-mode .solution-reference-editor>summary span{color:#9ca2b3}
+.dark-mode .book-suggestions{background:#1a202b;border-color:#3a4556}.dark-mode .book-suggestion{color:#d5dbea}.dark-mode .book-suggestion:hover,.dark-mode .book-suggestion.active{background:#29243e;color:#c2b8ff}
+.dark-mode .answer-content{color:#d2dbe7;border-color:#6689bd}
+.dark-mode .quiz-answer{background:#1b302a;color:#d9f0e6;border-color:#40b48d}.dark-mode .quiz-chapter-pick:has(input:checked){background:#29243e;border-color:#7669bd}.dark-mode .quiz-all-chapters{background:#202633}
+.dark-mode .accuracy-label b{color:#e5eaf2}.dark-mode .accuracy-label span{color:#9ca8b9}
+.dark-mode .modal-backdrop{background:#070a10bf}.dark-mode .close-btn{background:#293241;color:#d8dfeb}.dark-mode .toast{background:#293144;color:#f3f5f9}
+.dark-mode .theme-toggle{color:#dce4f1}
+.dark-mode .mobile-menu{color:#d4dbea}
+.dark-mode .crop-viewport{background:#111720}
+.theme-toggle{display:inline-flex;align-items:center;gap:7px;padding:5px 8px;border:1px solid #e5e7ef;border-radius:999px;background:var(--card,#fff);color:#666b7b;cursor:pointer;font:700 10px 'DM Sans',sans-serif;transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
+.theme-toggle:hover{border-color:#a99aff;background:#f7f5ff}.theme-toggle-icon{font-size:14px;line-height:1}.theme-toggle-track{width:28px;height:16px;padding:2px;border-radius:99px;background:#d7dbe4;transition:background .2s}.theme-toggle-track i{display:block;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #18202c55;transition:transform .2s}.theme-toggle[aria-checked=true] .theme-toggle-track{background:#7866df}.theme-toggle[aria-checked=true] .theme-toggle-track i{transform:translateX(12px)}.theme-toggle:focus-visible{outline:3px solid #9b8af766;outline-offset:2px}
+@media(max-width:500px){.theme-toggle{gap:5px;padding:5px 6px}.theme-toggle-label{font-size:9px}.theme-toggle-track{width:25px}.theme-toggle[aria-checked=true] .theme-toggle-track i{transform:translateX(9px)}}
+@media(prefers-reduced-motion:reduce){.theme-toggle,.theme-toggle-track,.theme-toggle-track i{transition:none}}
+@media print{body.dark-mode{--ink:#111;--muted:#555;--bg:#fff;--card:#fff;background:#fff!important;color:#111!important;color-scheme:light}.dark-mode .print-book,.dark-mode .print-book *{background-color:transparent!important;color:#111!important;border-color:#aaa!important;box-shadow:none!important}.dark-mode .print-book{background:#fff!important}.dark-mode .formula-print-note,.dark-mode .formula-print-plain,.dark-mode .formula-print-entry>p{color:#111!important}.dark-mode .formula-print-group>h2{color:#111!important}}
+@media screen{.dark-mode .katex,.dark-mode .katex-display,.dark-mode .katex *{color:#e7ecf5}}
+.dark-mode .formula-card:nth-child(4n+1){border-left-color:#9b8bff!important}.dark-mode .formula-card:nth-child(4n+2){border-left-color:#e78291!important}.dark-mode .formula-card:nth-child(4n+3){border-left-color:#55c8ae!important}.dark-mode .formula-card:nth-child(4n){border-left-color:#e6b85d!important}
+
+@media print{.dark-mode .print-book .katex,.dark-mode .print-book .katex *{color:#111!important}}
