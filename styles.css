@@ -430,3 +430,6 @@ body{background:linear-gradient(145deg,#f5f9ff 0%,#fff 48%,#fff7f7 100%);color:v
 .quiz-chapter-pick small{color:#8590a2;font-size:10px}
 .quiz-all-chapters{background:#f8f9fc}
 .quiz-quiz-settings{margin-top:16px}
+
+/* Comfortable paging for large local collections. */
+.load-more-wrap{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:17px 0 4px}.load-more-wrap .subtle{font-size:10px}
