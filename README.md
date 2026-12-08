@@ -24,7 +24,7 @@ GitHub Pages hosts the app files only. Your questions are never uploaded to GitH
 - User-created chapters and topic lists; rename, reorder, and delete chapters.
 - Responsive phone-first navigation with a persistent bottom tab bar and an expandable sections drawer; desktop keeps its full sidebar workspace.
 - Independent questions with permanent generated IDs, source, remarks, optional topic, star status, and optional original image.
-- Search and filters, card/list switch, bulk selection, reassignment, deletion, and selected-question export.
+- Search across the complete local collection, filters, card/list switch, bulk selection, reassignment, deletion, and selected-question export. Questions and formulas display five at a time with a Show 5 more control.
 - IndexedDB storage, JSON backup/restore, and offline app shell.
 - Optional account-based Firebase Authentication and Firestore sync, with per-account database rules and timestamp-based merging across devices.
 - Camera/image upload with editable OCR draft preview.
@@ -39,7 +39,7 @@ The app ships with Firebase connection code, an empty web-config template, and s
 3. Create a **Cloud Firestore** database. Open its **Rules** tab, paste the contents of `firestore.rules`, and publish the rules.
 4. In **Authentication → Settings → Authorized domains**, add the domain where you will use the app, including your `username.github.io` GitHub Pages host. Keep `localhost` for VS Code testing.
 5. Commit `firebase-config.js` with the other app files. Its web config identifies the project but is not an admin credential. **Never put a service-account JSON/private key in this app or GitHub.** The security rules restrict reads and writes to the signed-in user's own UID.
-6. Refresh the app. Open **Backup & Settings → Firebase connection**, create an account, or sign in on each device with the same account. The first sync merges the local and cloud collections; later edits sync while online. Deletions and edits also sync.
+6. Refresh the app. Open **Backup & Settings → Firebase connection**, create an account, or sign in on each device with the same account. The first sync merges the local and cloud collections. Later opens check only records changed since the last successful sync for that account, reducing repeat Firestore reads; local search remains immediate and covers every saved question. Deletions and edits also sync.
 
 ### What syncs, and what stays local
 
@@ -47,7 +47,7 @@ The app ships with Firebase connection code, an empty web-config template, and s
 - **Local by default:** uploaded question images, OCR draft text, and temporary previews. This keeps the app useful without a storage bucket or added billing setup. JSON backup still includes the retained original images.
 - **Optional image cloud sync:** turn on **Sync original images too** in the Firebase panel. This uploads source images to Firebase Storage, limited to 12 MB each by the included `storage.rules`. You must create the Storage bucket, publish those rules, and add `storageBucket` in the web config. Firebase currently requires the **Blaze pay-as-you-go billing plan** for Cloud Storage, even though no-cost usage may be available; attach a billing account only if you choose to enable image sync. Review current [Firebase Storage setup requirements](https://firebase.google.com/docs/storage/web/start) and [Firebase pricing](https://firebase.google.com/pricing) first.
 
-The app does not store your Firebase password. Firebase Authentication keeps the sign-in session in that browser. Local saves continue if you are offline; cloud sync resumes when the connection returns. When the same record was edited on two devices, the most recent edit timestamp wins. Keep periodic JSON backups as an independent recovery option.
+The app does not store or display your Firebase password. Firebase Authentication keeps the sign-in session in that browser. If you forget the password, use **Forgot password?** on the sign-in panel (or **Send password reset email** while signed in) to receive Firebase’s reset link by email. The app cannot reveal an existing Firebase password. Local saves continue if you are offline; cloud sync resumes when the connection returns. When the same record was edited on two devices, the most recent edit timestamp wins. Keep periodic JSON backups as an independent recovery option.
 
 ## Edit/delete verification code and exam countdown
 
