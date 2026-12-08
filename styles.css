@@ -493,3 +493,37 @@ body.dark-mode{--ink:#edf1f7;--muted:#a4afbf;--line:#303949;--purple:#aa9cff;--p
 .dark-mode .formula-card:nth-child(4n+1){border-left-color:#9b8bff!important}.dark-mode .formula-card:nth-child(4n+2){border-left-color:#e78291!important}.dark-mode .formula-card:nth-child(4n+3){border-left-color:#55c8ae!important}.dark-mode .formula-card:nth-child(4n){border-left-color:#e6b85d!important}
 
 @media print{.dark-mode .print-book .katex,.dark-mode .print-book .katex *{color:#111!important}}
+/* More comfortable reading scale across the app; print sizing remains controlled by PDF settings. */
+@media screen{
+  body{font-size:15px}
+  .topbar .crumb{font-size:13px}.deadline-chip{font-size:11px}
+  .brand small{font-size:11px}.nav-label{font-size:10px}.nav-item{font-size:13px}.nav-count{font-size:11px}.sidebar-foot{font-size:11px}.offline-badge b{font-size:11px}.offline-badge small{font-size:10px}
+  .eyebrow{font-size:11px}.page-head h1{font-size:28px}.page-head p{font-size:14px}
+  .btn{font-size:13px}.btn-small{font-size:12px}
+  .stat-label{font-size:12px}.stat-value{font-size:27px}.stat-foot{font-size:11px}
+  .panel-head h2{font-size:15px}.subtle{font-size:12px}
+  .bar-label{font-size:12px}.recent-info b{font-size:12px}.recent-info small{font-size:11px}.q-index{font-size:11px}
+  .input,.select,.textarea{font-size:13px}.search-box:before{font-size:21px}
+  .qid{font-size:11px}.tag{font-size:11px}.question-text{font-size:15px;line-height:1.75}.q-meta{font-size:11px}
+  .answer-reveal summary{font-size:12px}.answer-content{font-size:13px}
+  .chapter-card h3{font-size:15px}.chapter-card p{font-size:12px}.chapter-card-foot{font-size:11px}
+  .field label{font-size:12px}.field-help{font-size:11px}.checkline{font-size:12px}
+  .setting-item b{font-size:13px}.setting-item p{font-size:12px}.pill{font-size:11px}
+  .builder-row b{font-size:12px}.builder-row small{font-size:11px}
+  .formula-card-head h2,.formula-card-head h3{font-size:17px}.formula-topic{font-size:11px}.formula-notes{font-size:13px}.formula-plain-text{font-size:14px}
+  .formula-preview-label{font-size:11px}.formula-preview.formula-plain-preview{font-size:15px}
+  .formula-side-note{font-size:14px}.math-tool{font-size:12px}
+  .modal-head h2{font-size:18px}.modal-body,.question-text{font-size:15px}.close-btn{font-size:18px}
+  .notice,.pin-hint{font-size:12px}.toast{font-size:13px}
+  .quiz-question{font-size:18px}.quiz-question-text{font-size:17px}.quiz-answer{font-size:15px}.accuracy-label b{font-size:13px}.accuracy-label span{font-size:11px}
+  .theme-toggle{font-size:11px}
+}
+@media screen and (max-width:800px){
+  .question-text{font-size:15px}.answer-reveal summary{font-size:13px}.answer-content{font-size:14px}
+}
+@media screen and (max-width:500px){
+  .page-head h1{font-size:25px}.page-head p{font-size:14px}.nav-item{font-size:14px}
+  .btn{font-size:13px}.btn-small{font-size:12px}.input,.select,.textarea{font-size:14px}
+  .question-text{font-size:15px}.q-meta{font-size:11px}.field label{font-size:13px}.field-help{font-size:12px}
+  .stat-label{font-size:12px}.stat-foot{font-size:11px}.setting-item b{font-size:14px}.setting-item p{font-size:13px}
+}
