@@ -529,3 +529,4 @@ body.dark-mode{--ink:#edf1f7;--muted:#a4afbf;--line:#303949;--purple:#aa9cff;--p
 }
 
 .question-math-toolbar{margin:8px 0 6px}.question-math-preview-wrap{margin:8px 0 5px;padding:10px 12px;border:1px solid #e9e7f3;border-radius:10px;background:#faf9ff}.question-math-preview-wrap .field-help{margin-top:0}.question-math-preview{min-height:26px;line-height:1.8;overflow-wrap:anywhere;color:#42415e}.question-math-preview mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}body.dark-mode .question-math-preview-wrap{background:#151a24;border-color:#303848}body.dark-mode .question-math-preview{color:#e0e5ee}
+.crop-controls{display:flex;align-items:center;gap:10px;margin:0 0 9px}.crop-controls span{font-size:10px;color:#77768a}.crop-controls button:disabled{opacity:.55;cursor:wait}
