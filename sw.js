@@ -1,4 +1,3 @@
-const CACHE='quant-vault-shell-v41';
 const CACHE='quant-vault-shell-v43';
 const SHELL=['./','./index.html','./styles.css','./app.js','./firebase-config.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));
