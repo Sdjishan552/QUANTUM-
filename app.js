@@ -38,6 +38,9 @@ function formatOcrText(raw=''){
   if(current.length)paragraphs.push(current.join(' '));
   let text=paragraphs.join('\n\n').replace(/\s+$/,'').replace(/\s+\bpage(?:\s+\d+)?\s*$/i,'');
   text=text.replace(/\b(?:Rs\.?|INR)\s*(?=\d)/gi,'₹ ');
+  const mixedGlyphFractions={'½':'\\frac{1}{2}','⅓':'\\frac{1}{3}','⅔':'\\frac{2}{3}','¼':'\\frac{1}{4}','¾':'\\frac{3}{4}','⅕':'\\frac{1}{5}','⅖':'\\frac{2}{5}','⅗':'\\frac{3}{5}','⅘':'\\frac{4}{5}','⅙':'\\frac{1}{6}','⅚':'\\frac{5}{6}','⅛':'\\frac{1}{8}','⅜':'\\frac{3}{8}','⅝':'\\frac{5}{8}','⅞':'\\frac{7}{8}'};
+  text=text.replace(/(^|[^\w\\])(-?\d+)\s+(\d+)\s*\/\s*(\d+)(?![\w/])/g,(_,before,whole,numerator,denominator)=>`${before}\\(${whole}\\,\\frac{${numerator}}{${denominator}}\\)`);
+  text=text.replace(/(^|[^\w\\])(-?\d+)\s*([½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞])/g,(_,before,whole,fraction)=>`${before}\\(${whole}\\,${mixedGlyphFractions[fraction]}\\)`);
   const simpleFractions={'½':'\\(\\frac{1}{2}\\)','⅓':'\\(\\frac{1}{3}\\)','⅔':'\\(\\frac{2}{3}\\)','¼':'\\(\\frac{1}{4}\\)','¾':'\\(\\frac{3}{4}\\)','⅕':'\\(\\frac{1}{5}\\)','⅖':'\\(\\frac{2}{5}\\)','⅗':'\\(\\frac{3}{5}\\)','⅘':'\\(\\frac{4}{5}\\)','⅙':'\\(\\frac{1}{6}\\)','⅚':'\\(\\frac{5}{6}\\)','⅛':'\\(\\frac{1}{8}\\)','⅜':'\\(\\frac{3}{8}\\)','⅝':'\\(\\frac{5}{8}\\)','⅞':'\\(\\frac{7}{8}\\)'};
   text=text.replace(/[½⅓⅔¼¾⅕⅖⅗⅘⅙⅚⅛⅜⅝⅞]/g,ch=>simpleFractions[ch]);
   text=text.replace(/(^|[^\w/\\])(\d{1,6})\s*\/\s*(\d{1,6})(?![\w/])/g,(_,before,numerator,denominator)=>`${before}\\(\\frac{${numerator}}{${denominator}}\\)`);
