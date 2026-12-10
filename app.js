@@ -230,18 +230,17 @@ async function runOcr(){
     let best=null,attempts=0;
     for(const turn of turns){
       attempts++;
-      status.textContent=attempts===1?'Reading text…':`Checking another page direction (${attempts} of 4)…`;
+      status.textContent='Scanning image direction '+attempts+' of 4…';
       const candidate=rotateOcrCanvas(prepared,turn);
       const result=await worker.recognize(candidate,{rotateAuto:true},{text:true,blocks:true});
       const scored=scoreOcrCandidate(result);
       if(!best||scored.score>best.scored.score)best={turn,result,scored};
-      if(scored.confidence>=78&&(scored.text.length>=35||(scored.text.match(/[\p{L}\p{N}]+/gu)||[]).length>=5))break;
     }
     const extracted=formatOcrText(best?.scored.text||'');
     if(!extracted)throw new Error('No text was detected. Try cropping closer to the printed question, or type it manually.');
     $('#qText').value=extracted;
     const confidence=Math.round(best.scored.confidence);
-    const directionNote=best.turn?' Page direction corrected.':attempts>1?` Checked ${attempts} page directions.`:'';
+    const directionNote=' Best of all 4 image directions selected ('+best.turn+'° rotation).';
     status.textContent=confidence<45?`Low recognition confidence (${confidence}%).${directionNote} The editable text may be inaccurate. Crop around the question, keep the question large in the frame, and check every symbol against the image.`:`Text extracted · estimated recognition confidence ${confidence}%.${directionNote} Ratios, currency, fractions, roots, and powers are formatted where clear. Check every symbol against the image before saving.`;
     toast(confidence<45?'Text extracted with low confidence. Please review it.':'Text extraction complete. Please review it.');
   }catch(e){
